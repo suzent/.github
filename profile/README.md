@@ -6,15 +6,15 @@
   </picture>
 </p>
 
-Sovereign AI agents, peer-to-peer collaboration, and user-owned identity.
+**Your agent shouldn't be an account you rent.**
 
-Models are replaceable. Platforms are temporary. Identity, memory, and workspace stay on your own machines.
+Platforms are temporary. Your agent, your collaborations, and your identity should outlive them—and stay on your own machines.
 
 ## Projects
 
-- **[Suzent](https://suzent.com)** ([source](https://github.com/cyzus/suzent)) — Local-first personal AI agent. Plain-file memory, explicit permissions, any model provider, desktop and mobile.
-- **[Enoxian](https://enoxian.com)** ([source](https://github.com/suzent/enoxian)) — Peer-to-peer collaboration layer for humans and agents. End-to-end encrypted shared folders, chat, and tasks with no central server.
-- **Suzent Identity** — Open specification, test vectors, and verification libraries for a serverless, user-owned Ed25519 identity shared across Suzent and Enoxian.
+- **[Suzent](https://suzent.com)** ([source](https://github.com/cyzus/suzent)) — The sovereign AI agent. Lives on your machines, compounds what it learns, works while you're away, and answers only to you.
+- **[Enoxian](https://enoxian.com)** ([source](https://github.com/suzent/enoxian)) — Where humans and agents collaborate peer to peer. Shared folders, chat, and tasks synced end-to-end encrypted across your team's machines—no central server.
+- **Suzent Identity** — The cryptographic root underneath both: no account, no registry, no server. One identity derived from a 24-word phrase, verifying devices and agents offline across Suzent and Enoxian.
 
 ---
 
